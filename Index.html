@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI at Dwight Global | Learning Support Exploration</title>
+    <style>
+        :root {
+            --dwight-blue: #004B87;
+            --accent-blue: #0071e3;
+            --bg-light: #fbfbfd;
+            --text-main: #1d1d1f;
+            --text-secondary: #5f5f66;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-main);
+            line-height: 1.5;
+        }
+
+        /* HERO (softened) */
+        .hero {
+            background: linear-gradient(180deg, #0b1f33 0%, #132f4a 100%);
+            padding: 20px 20px;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero img.logo {
+            max-height: 70px;
+            margin-bottom: 14px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #d0d6dc;
+        }
+
+        .container {
+            max-width: 1050px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            padding: 15px 0;
+        }
+
+        /* INTRO */
+        .intro-box {
+            background: #fff;
+            border-radius: 16px;
+            padding: 20px 30px;
+            margin: -20px auto 15px;
+            max-width: 820px;
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        .intro-box h3 {
+            margin-bottom: 10px;
+        }
+
+        /* FEATURES */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 18px;
+            margin-top: 15px;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            border-radius: 14px;
+            padding: 18px;
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+
+        .card h3 {
+            font-size: 15px;
+            color: var(--dwight-blue);
+            font-weight: 700;
+        }
+
+        .card p {
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        /* QUESTION */
+        .question-prompt {
+            background: rgba(0, 75, 135, 0.06);
+            border-left: 4px solid var(--accent-blue);
+            border-radius: 16px;
+            padding: 18px 26px;
+            margin: 15px auto;
+            max-width: 620px;
+            text-align: center;
+        }
+
+        .question-prompt-title {
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--accent-blue);
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .question-prompt-text {
+            font-size: 18px;
+            font-weight: 600;
+            font-style: italic;
+        }
+
+        /* PRIVACY (reduced + clearer) */
+        .privacy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 18px;
+            margin-top: 15px;
+        }
+
+        .privacy-item {
+            background: #fff;
+            border: 1px solid rgba(0, 0, 0, 0.08);
+            border-radius: 14px;
+            padding: 22px 18px;
+            text-align: center;
+        }
+
+        .privacy-icon {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .privacy-item h4 {
+            font-size: 15px;
+            margin-bottom: 6px;
+        }
+
+        .privacy-item p {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        /* FOOTER */
+        footer {
+            padding: 30px 20px;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 13px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 18px 36px;
+            background: var(--accent-blue);
+            color: #fff;
+            font-size: 18px;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 14px;
+            box-shadow: 0 10px 30px rgba(0, 113, 227, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 36px rgba(0, 113, 227, 0.45);
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Proposed AI at Dwight Global</h1>
+            <p>Exploring a learning assistant built for students</p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="intro-box">
+            <h3>What we are asking</h3>
+            <p><strong>Could a Dwight-specific AI learning assistant support your learning while protecting privacy and
+                    respecting your teachers' role?</strong></p>
+        </div>
+    </div>
+
+    <div class="container section">
+        <div style="text-align:center;margin-bottom:15px;">
+            <h2 style="font-size:28px;">What this would be</h2>
+            <p style="color:var(--text-secondary);">A secure, school-governed AI designed for Dwight Global</p>
+        </div>
+
+        <div class="feature-grid">
+            <div class="card">
+                <div class="card-header">🏫 <h3>Built for Dwight</h3>
+                </div>
+                <p>Uses your Canvas courses, teacher explanations, and operates only inside Dwight systems</p>
+            </div>
+            <div class="card">
+                <div class="card-header">🔒 <h3>Closed & Secure</h3>
+                </div>
+                <p>No internet access, no public data sources, and student data never leaves Dwight</p>
+            </div>
+            <div class="card">
+                <div class="card-header">🛡️ <h3>Privacy-first</h3>
+                </div>
+                <p>No student data used for training or shared externally—school-controlled at all times</p>
+            </div>
+            <div class="card">
+                <div class="card-header">📘 <h3>Learning support only</h3>
+                </div>
+                <p>Helps explain content, not complete work for you. Does not affect grades or academic standing</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container section">
+        <h2 style="text-align:center;font-size:26px;margin-bottom:10px;">How Dwight AI Could Help You</h2>
+
+        <div class="question-prompt">
+            <div class="question-prompt-title">You ask</div>
+            <div class="question-prompt-text">"I have exams next week. What should I focus on?"</div>
+        </div>
+
+        <div style="display: flex; justify-content: center; margin-top: 15px;">
+            <table
+                style="width: auto; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 2px 10px rgba(0,0,0,0.06);">
+                <thead>
+                    <tr style="background: #f5f5f7;">
+                        <th
+                            style="padding: 10px 14px; text-align: left; border: 1px solid #e5e5e5; font-size: 14px; font-weight: 700;">
+                            🌐 Regular AI (like ChatGPT)
+                        </th>
+                        <th
+                            style="padding: 10px 14px; text-align: left; border: 1px solid #e5e5e5; font-size: 14px; font-weight: 700; background: #e6f2ff;">
+                            🏫 Dwight AI (Built Just for You)
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="padding: 8px 14px; border: 1px solid #e5e5e5; vertical-align: top;">
+                            <strong style="color: var(--text-main); font-size: 13px;">❌ Gives generic study
+                                tips</strong><br>
+                            <span style="color: var(--text-secondary); font-size: 12px;">"Make flashcards and review
+                                your notes"</span>
+                        </td>
+                        <td
+                            style="padding: 8px 14px; border: 1px solid #e5e5e5; vertical-align: top; background: #f8fbff;">
+                            <strong style="color: var(--dwight-blue); font-size: 13px;">✅ Checks your Canvas
+                                schedule</strong><br>
+                            <span style="color: var(--text-secondary); font-size: 12px;">"You have Math and Science
+                                exams on Thursday"</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px 14px; border: 1px solid #e5e5e5; vertical-align: top;">
+                            <strong style="color: var(--text-main); font-size: 13px;">❌ Doesn't know what you're
+                                learning</strong><br>
+                            <span style="color: var(--text-secondary); font-size: 12px;">Has no idea what's in your
+                                classes</span>
+                        </td>
+                        <td
+                            style="padding: 8px 14px; border: 1px solid #e5e5e5; vertical-align: top; background: #f8fbff;">
+                            <strong style="color: var(--dwight-blue); font-size: 13px;">✅ Knows exactly what you're
+                                studying</strong><br>
+                            <span style="color: var(--text-secondary); font-size: 12px;">Reviews your actual class
+                                topics and units</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px 14px; border: 1px solid #e5e5e5; vertical-align: top;">
+                            <strong style="color: var(--text-main); font-size: 13px;">❌ Can't help you
+                                prioritize</strong><br>
+                            <span style="color: var(--text-secondary); font-size: 12px;">Doesn't know which subjects
+                                need attention</span>
+                        </td>
+                        <td
+                            style="padding: 8px 14px; border: 1px solid #e5e5e5; vertical-align: top; background: #f8fbff;">
+                            <strong style="color: var(--dwight-blue); font-size: 13px;">✅ Tells you where to
+                                focus</strong><br>
+                            <span style="color: var(--text-secondary); font-size: 12px;">"Spend more time on Chapter 7
+                                (you got 65% on that quiz)"</span>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 8px 14px; border: 1px solid #e5e5e5; vertical-align: top;">
+                            <strong style="color: var(--text-main); font-size: 13px;">❌ Uses random
+                                examples</strong><br>
+                            <span style="color: var(--text-secondary); font-size: 12px;">Not connected to what your
+                                teacher taught</span>
+                        </td>
+                        <td
+                            style="padding: 8px 14px; border: 1px solid #e5e5e5; vertical-align: top; background: #f8fbff;">
+                            <strong style="color: var(--dwight-blue); font-size: 13px;">✅ Uses your teacher's
+                                style</strong><br>
+                            <span style="color: var(--text-secondary); font-size: 12px;">Explains things the way Ms.
+                                Johnson does in class</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div style="text-align:center;margin-top:30px;">
+            <a href="https://tally.so/r/MeRQ10" class="cta-button">Participate in Student Survey</a>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
